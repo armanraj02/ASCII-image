@@ -42,3 +42,8 @@ Use S for the current ASCII frame. Choose TXT in the save dialog for monospaced 
 - To run the integration checks, activate .venv and run `python -m unittest discover -s tests -v`. Tests use temporary media and create a local Tk window.
 
 # ASCII-image
+
+## Web version (Windows and mobile)
+
+Open the web studio at https://armanraj02.github.io/ASCII-image/ after GitHub Pages is enabled. The browser edition uses Canvas to render images, videos and live camera frames locally. Select a file, choose a color theme, adjust density and tone, or download PNG and TXT. Animation recording uses the browser's supported MP4 or WebM format. Available codecs and camera access depend on the browser. The browser edition supports full-frame and manual crops. The Windows desktop edition includes MediaPipe tracking and FFmpeg export.
+

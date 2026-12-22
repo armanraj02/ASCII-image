@@ -1,0 +1,44 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#131515">
+<title>ASCII EYES — Digital Emotions</title>
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<header><a class="brand" href="./"><span class="mark">◉</span><span>ASCII EYES<small>Digital Emotions</small></span></a><a class="repo" href="https://github.com/armanraj02/ASCII-image">GitHub ↗</a></header>
+<main>
+<div class="intro"><div><div class="eyebrow">CREATIVE STUDIO</div><h1>Every image, in characters.</h1><p>Turn photos and motion into vivid ASCII art, directly on your device.</p></div><div class="actions"><button id="open" class="primary">＋ Open media</button><button id="camera">Camera</button><input id="file" type="file" accept="image/*,video/*" multiple hidden></div></div>
+<div class="workspace">
+<section class="preview-panel">
+<div class="bar"><span id="filename">Preview</span><div class="actions"><button id="original" disabled>Original</button><button id="fullscreen">⛶ Fullscreen</button></div></div>
+<div id="stage" class="stage">
+<canvas id="art" hidden></canvas>
+<div id="empty" class="empty"><div class="ascii-logo" aria-hidden="true"> .::--==++==--::. <br>.:+*#%@%%@%#*+:.<br> :+#@%*  *%@#+: <br> .-=+**##**+=-. </div><h2>Drop an image or video</h2><p>Choose a file from your device to begin.</p><button id="choose" class="primary">Choose media</button></div>
+</div>
+<div id="playback" class="playback" hidden><button id="play">Play</button><button id="restart">↺</button><input id="seek" type="range" min="0" max="1" step=".01" value="0" aria-label="Seek"><span id="timestamp">0:00</span><label><input id="loop" type="checkbox" checked> Loop</label></div>
+<div class="bar status"><span id="status" role="status">Ready · Your media stays on your device</span><button id="next" hidden>Next file →</button></div>
+</section>
+<aside class="panel">
+<div class="panel-head"><h2>Adjust</h2><button id="reset">Enhance / Reset</button></div>
+<label>Color theme<select id="theme"><option>Original colors</option><option>Rainbow</option><option>Neon sunset</option><option>Monochrome</option><option>Matrix green</option><option>Amber terminal</option><option>Cyan cyberpunk</option></select></label>
+<label>Character set<select id="ramp"><option>Detailed</option><option>Classic</option><option>Blocks</option></select></label>
+<label>Detail <output for="density" id="densityVal"></output><input type="range" id="density" min="45" max="330" value="220"></label>
+<label>Brightness <output id="brightnessVal"></output><input type="range" id="brightness" min="-50" max="50" value="0"></label>
+<label>Contrast <output id="contrastVal"></output><input type="range" id="contrast" min=".5" max="2" step=".05" value="1.05"></label>
+<label>Gamma <output id="gammaVal"></output><input type="range" id="gamma" min=".5" max="2.5" step=".05" value="1.15"></label>
+<label>Sharpness <output id="sharpnessVal"></output><input type="range" id="sharpness" min="0" max="1.5" step=".05" value=".55"></label>
+<label class="check"><input id="invert" type="checkbox"> Invert tones</label>
+<label class="check"><input id="motion" type="checkbox"> Animate photos</label>
+<label>Framing<select id="crop"><option value="full">Entire image</option><option value="manual">Manual crop</option></select></label>
+<div id="cropGuide" hidden>Switch to Original and drag over the area you want to crop. <button id="clearCrop">Clear crop</button></div>
+<div class="panel-head export-title"><h2>Export</h2></div>
+<label>Canvas<select id="size"><option value="original">Original ratio</option><option value="landscape">1920 × 1080</option><option value="reel">1080 × 1920 (Reel)</option><option value="square">1080 × 1080</option></select></label>
+<div class="export"><button id="png" disabled>Save PNG</button><button id="txt" disabled>Save TXT</button><button id="record" class="primary wide" disabled>Record animation</button></div>
+<p class="hint" id="recordHint">Recordings use the video format supported by your browser.</p>
+</aside></div>
+</main>
+<video id="video" playsinline preload="metadata" hidden></video><script src="studio.js" defer></script>
+</body></html>
